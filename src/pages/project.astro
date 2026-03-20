@@ -12,56 +12,35 @@ const { meta_title, meta_description, current_page } = seoData.work;
   <div id="tt-content-wrap">
     <div
       id="page-header"
-      class="ph-full ph-full-m ph-cap-xlg ph-center ph-image-parallax ph-caption-parallax"
+      class="ph-full ph-full-m ph-cap-xxxxlg ph-center ph-image-parallax ph-caption-parallax"
     >
-      <div class="ph-image ph-image-cover-1">
-        <div class="ph-image-inner">
-          <img
-            src="assets/img/portfolio/1920/portfolio-1.jpg"
-            alt="Jewellery Brand Design"
-          />
-        </div>
-      </div>
-
       <div class="page-header-inner tt-wrap">
         <div class="ph-caption">
           <div class="ph-caption-inner">
-            <h1 class="ph-caption-title">Luxe Jewels</h1>
-            <div class="ph-caption-categories">
-              <div class="ph-caption-category">Jewellery</div>
-              <div class="ph-caption-category">Brand Identity</div>
+            <h2 class="ph-caption-subtitle">My Work</h2>
+            <h1 class="ph-caption-title">Projects</h1>
+            <div class="ph-caption-description max-width-700">
+              A collection of web and mobile applications built with modern technologies<br />
+              showcasing expertise in React, Angular, React Native, and more.
             </div>
           </div>
         </div>
       </div>
 
-      <!-- <div class="ph-share">
-        <div class="ph-share-inner">
-          <div class="ph-share-trigger">
-            <div class="ph-share-text">Share</div>
-            <div class="ph-share-icon"><i class="fas fa-share"></i></div>
-          </div>
-          <div class="ph-share-buttons">
-            <ul>
-              <li>
-                <a href="#" class="tt-magnetic-item" title="Share on Facebook"
-                  ><i class="fa-brands fa-facebook-f"></i></a
-                >
-              </li>
-              <li>
-                <a href="#" class="tt-magnetic-item" title="Share on X"
-                  ><i class="fa-brands fa-x-twitter"></i></a
-                >
-              </li>
-              <li>
-                <a href="#" class="tt-magnetic-item" title="Share on Pinterest"
-                  ><i class="fa-brands fa-pinterest"></i></a
-                >
-              </li>
-            </ul>
+      <div class="page-header-inner ph-mask">
+        <div class="ph-mask-inner tt-wrap">
+          <div class="ph-caption">
+            <div class="ph-caption-inner">
+              <h2 class="ph-caption-subtitle">Portfolio</h2>
+              <h1 class="ph-caption-title">All Projects</h1>
+              <div class="ph-caption-description max-width-700">
+                25+ production projects delivered across various industries<br />
+                demonstrating technical expertise and problem-solving skills.
+              </div>
+            </div>
           </div>
         </div>
-      </div> -->
+      </div>
 
       <div class="tt-scroll-down">
         <a
@@ -87,306 +66,514 @@ const { meta_title, meta_description, current_page } = seoData.work;
     </div>
 
     <div id="tt-page-content">
-      <div class="tt-section padding-top-xlg-120 padding-bottom-xlg-120">
+      <!-- Projects Filter Section -->
+      <div class="tt-section padding-top-xlg-120 padding-bottom-xlg-80">
         <div class="tt-section-inner tt-wrap">
           <div class="tt-row">
-            <div class="tt-col-lg-4 padding-right-md-5-p">
-              <div class="tt-heading tt-heading-xlg margin-bottom-30">
+            <div class="tt-col-xl-8">
+              <div class="tt-heading tt-heading-xxxlg">
+                <h3 class="tt-heading-subtitle tt-text-reveal">Portfolio</h3>
+                <h2 class="tt-heading-title tt-text-reveal">All Projects</h2>
+              </div>
+              <div
+                class="tt-text-uppercase max-width-400 margin-left-xlg-10-p text-pretty tt-text-reveal"
+              >
+                Browse through my complete collection of technical projects
+              </div>
+            </div>
+            <div class="tt-col-xl-4 tt-align-self-end margin-top-30">
+              <div class="tt-big-round-ptn tt-anim-fadeinup">
+                <a
+                  href="#contact"
+                  class="tt-big-round-ptn-holder tt-magnetic-item"
+                >
+                  <div class="tt-big-round-ptn-inner">Start<br /> Project</div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Projects Grid Section -->
+      <div class="tt-section no-padding-top padding-bottom-xlg-120">
+        <div class="tt-section-inner">
+          <div class="tt-portfolio-preview-list tt-ppli-square tt-ppli-hover">
+            <div class="tt-ppl-items-list">
+              <!-- ERP System Project -->
+              <a href="/project-details/erp-system" class="tt-ppl-item">
+                <div class="tt-ppli-preview">
+                  <div class="tt-ppli-preview-image">
+                    <img
+                      src="assets/img/portfolio/800/erp-dashboard-main.png"
+                      alt="Enterprise ERP System"
+                    />
+                  </div>
+                </div>
+                <div class="tt-ppl-item-inner">
+                  <div class="tt-ppl-item-holder">
+                    <div class="tt-ppli-col tt-ppli-col-count">
+                      <div class="tt-ppli-count">01</div>
+                    </div>
+                    <div class="tt-ppli-col tt-ppli-col-caption">
+                      <div class="tt-ppli-caption">
+                        <h2 class="tt-ppli-title">Enterprise ERP System</h2>
+                        <div class="tt-ppli-categories">
+                          <div class="tt-ppli-category">Angular</div>
+                          <div class="tt-ppli-category">Dashboard</div>
+                          <div class="tt-ppli-category">Enterprise</div>
+                        </div>
+                      </div>
+                    </div>
+                    <div
+                      class="tt-ppli-col tt-ppli-col-info tt-justify-content-md-end"
+                    >
+                      <div class="tt-ppli-info">
+                        Manufacturing ERP with real-time analytics
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </a>
+
+              <!-- React Native Community App -->
+              <a href="/project-details/community-app" class="tt-ppl-item">
+                <div class="tt-ppli-preview">
+                  <div class="tt-ppli-preview-image">
+                    <img
+                      src="assets/img/portfolio/800/community-app.png"
+                      alt="Community Mobile App"
+                    />
+                  </div>
+                </div>
+                <div class="tt-ppl-item-inner">
+                  <div class="tt-ppl-item-holder">
+                    <div class="tt-ppli-col tt-ppli-col-count">
+                      <div class="tt-ppli-count">02</div>
+                    </div>
+                    <div class="tt-ppli-col tt-ppli-col-caption">
+                      <div class="tt-ppli-caption">
+                        <h2 class="tt-ppli-title">Community Mobile App</h2>
+                        <div class="tt-ppli-categories">
+                          <div class="tt-ppli-category">React Native</div>
+                          <div class="tt-ppli-category">Mobile</div>
+                          <div class="tt-ppli-category">Social</div>
+                        </div>
+                      </div>
+                    </div>
+                    <div
+                      class="tt-ppli-col tt-ppli-col-info tt-justify-content-md-end"
+                    >
+                      <div class="tt-ppli-info">
+                        Cross-platform community engagement platform
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </a>
+
+              <!-- E-commerce UI -->
+              <a href="/project-details/ecommerce-ui" class="tt-ppl-item">
+                <div class="tt-ppli-preview">
+                  <div class="tt-ppli-preview-image">
+                    <img
+                      src="assets/img/portfolio/800/ecommerce-dashboard.png"
+                      alt="E-commerce Dashboard"
+                    />
+                  </div>
+                </div>
+                <div class="tt-ppl-item-inner">
+                  <div class="tt-ppl-item-holder">
+                    <div class="tt-ppli-col tt-ppli-col-count">
+                      <div class="tt-ppli-count">03</div>
+                    </div>
+                    <div class="tt-ppli-col tt-ppli-col-caption">
+                      <div class="tt-ppli-caption">
+                        <h2 class="tt-ppli-title">E-commerce Dashboard</h2>
+                        <div class="tt-ppli-categories">
+                          <div class="tt-ppli-category">React</div>
+                          <div class="tt-ppli-category">Tailwind CSS</div>
+                          <div class="tt-ppli-category">E-commerce</div>
+                        </div>
+                      </div>
+                    </div>
+                    <div
+                      class="tt-ppli-col tt-ppli-col-info tt-justify-content-md-end"
+                    >
+                      <div class="tt-ppli-info">
+                        Admin dashboard for jewelry e-commerce
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </a>
+
+              <!-- SEO Websites -->
+              <a href="/project-details/seo-websites" class="tt-ppl-item">
+                <div class="tt-ppli-preview">
+                  <div class="tt-ppli-preview-image">
+                    <img
+                      src="assets/img/portfolio/800/seo-website.png"
+                      alt="SEO Optimized Websites"
+                    />
+                  </div>
+                </div>
+                <div class="tt-ppl-item-inner">
+                  <div class="tt-ppl-item-holder">
+                    <div class="tt-ppli-col tt-ppli-col-count">
+                      <div class="tt-ppli-count">04</div>
+                    </div>
+                    <div class="tt-ppli-col tt-ppli-col-caption">
+                      <div class="tt-ppli-caption">
+                        <h2 class="tt-ppli-title">SEO Websites</h2>
+                        <div class="tt-ppli-categories">
+                          <div class="tt-ppli-category">Astro</div>
+                          <div class="tt-ppli-category">Tailwind CSS</div>
+                          <div class="tt-ppli-category">SEO</div>
+                        </div>
+                      </div>
+                    </div>
+                    <div
+                      class="tt-ppli-col tt-ppli-col-info tt-justify-content-md-end"
+                    >
+                      <div class="tt-ppli-info">
+                        Multiple fast, SEO-optimized static websites
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </a>
+
+              <!-- AI Calling UI -->
+              <a href="/project-details/ai-calling" class="tt-ppl-item">
+                <div class="tt-ppli-preview">
+                  <div class="tt-ppli-preview-image">
+                    <img
+                      src="assets/img/portfolio/800/ai-calling-ui.png"
+                      alt="AI Calling Interface"
+                    />
+                  </div>
+                </div>
+                <div class="tt-ppl-item-inner">
+                  <div class="tt-ppl-item-holder">
+                    <div class="tt-ppli-col tt-ppli-col-count">
+                      <div class="tt-ppli-count">05</div>
+                    </div>
+                    <div class="tt-ppli-col tt-ppli-col-caption">
+                      <div class="tt-ppli-caption">
+                        <h2 class="tt-ppli-title">AI Calling Interface</h2>
+                        <div class="tt-ppli-categories">
+                          <div class="tt-ppli-category">React</div>
+                          <div class="tt-ppli-category">AI/ML</div>
+                          <div class="tt-ppli-category">Real-time</div>
+                        </div>
+                      </div>
+                    </div>
+                    <div
+                      class="tt-ppli-col tt-ppli-col-info tt-justify-content-md-end"
+                    >
+                      <div class="tt-ppli-info">
+                        Advanced user interface for AI calling system
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </a>
+
+              <!-- Hotel Booking UI -->
+              <a href="/project-details/hotel-booking" class="tt-ppl-item">
+                <div class="tt-ppli-preview">
+                  <div class="tt-ppli-preview-image">
+                    <img
+                      src="assets/img/portfolio/800/hotel-booking.png"
+                      alt="Hotel Booking System"
+                    />
+                  </div>
+                </div>
+                <div class="tt-ppl-item-inner">
+                  <div class="tt-ppl-item-holder">
+                    <div class="tt-ppli-col tt-ppli-col-count">
+                      <div class="tt-ppli-count">06</div>
+                    </div>
+                    <div class="tt-ppli-col tt-ppli-col-caption">
+                      <div class="tt-ppli-caption">
+                        <h2 class="tt-ppli-title">Hotel Booking System</h2>
+                        <div class="tt-ppli-categories">
+                          <div class="tt-ppli-category">Laravel</div>
+                          <div class="tt-ppli-category">Bootstrap</div>
+                          <div class="tt-ppli-category">Booking</div>
+                        </div>
+                      </div>
+                    </div>
+                    <div
+                      class="tt-ppli-col tt-ppli-col-info tt-justify-content-md-end"
+                    >
+                      <div class="tt-ppli-info">
+                        Complete hotel reservation and management system
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </a>
+
+              <!-- School Portal UI -->
+              <a href="/project-details/school-portal" class="tt-ppl-item">
+                <div class="tt-ppli-preview">
+                  <div class="tt-ppli-preview-image">
+                    <img
+                      src="assets/img/portfolio/800/school-portal.png"
+                      alt="School Management Portal"
+                    />
+                  </div>
+                </div>
+                <div class="tt-ppl-item-inner">
+                  <div class="tt-ppl-item-holder">
+                    <div class="tt-ppli-col tt-ppli-col-count">
+                      <div class="tt-ppli-count">07</div>
+                    </div>
+                    <div class="tt-ppli-col tt-ppli-col-caption">
+                      <div class="tt-ppli-caption">
+                        <h2 class="tt-ppli-title">School Management Portal</h2>
+                        <div class="tt-ppli-categories">
+                          <div class="tt-ppli-category">Laravel</div>
+                          <div class="tt-ppli-category">Tailwind CSS</div>
+                          <div class="tt-ppli-category">Education</div>
+                        </div>
+                      </div>
+                    </div>
+                    <div
+                      class="tt-ppli-col tt-ppli-col-info tt-justify-content-md-end"
+                    >
+                      <div class="tt-ppli-info">
+                        Comprehensive school administration system
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </a>
+
+              <!-- Inventory Management -->
+              <a href="/project-details/inventory" class="tt-ppl-item">
+                <div class="tt-ppli-preview">
+                  <div class="tt-ppli-preview-image">
+                    <img
+                      src="assets/img/portfolio/800/inventory-management.png"
+                      alt="Inventory Management System"
+                    />
+                  </div>
+                </div>
+                <div class="tt-ppl-item-inner">
+                  <div class="tt-ppl-item-holder">
+                    <div class="tt-ppli-col tt-ppli-col-count">
+                      <div class="tt-ppli-count">08</div>
+                    </div>
+                    <div class="tt-ppli-col tt-ppli-col-caption">
+                      <div class="tt-ppli-caption">
+                        <h2 class="tt-ppli-title">Inventory Management</h2>
+                        <div class="tt-ppli-categories">
+                          <div class="tt-ppli-category">React</div>
+                          <div class="tt-ppli-category">Dashboard</div>
+                          <div class="tt-ppli-category">Management</div>
+                        </div>
+                      </div>
+                    </div>
+                    <div
+                      class="tt-ppli-col tt-ppli-col-info tt-justify-content-md-end"
+                    >
+                      <div class="tt-ppli-info">
+                        Real-time inventory tracking and reporting
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </a>
+
+              <!-- Blog CMS -->
+              <a href="/project-details/blog-cms" class="tt-ppl-item">
+                <div class="tt-ppli-preview">
+                  <div class="tt-ppli-preview-image">
+                    <img
+                      src="assets/img/portfolio/800/blog-cms.png"
+                      alt="Blog CMS Frontend"
+                    />
+                  </div>
+                </div>
+                <div class="tt-ppl-item-inner">
+                  <div class="tt-ppl-item-holder">
+                    <div class="tt-ppli-col tt-ppli-col-count">
+                      <div class="tt-ppli-count">09</div>
+                    </div>
+                    <div class="tt-ppli-col tt-ppli-col-caption">
+                      <div class="tt-ppli-caption">
+                        <h2 class="tt-ppli-title">Blog CMS Frontend</h2>
+                        <div class="tt-ppli-categories">
+                          <div class="tt-ppli-category">Laravel</div>
+                          <div class="tt-ppli-category">CMS</div>
+                          <div class="tt-ppli-category">Content</div>
+                        </div>
+                      </div>
+                    </div>
+                    <div
+                      class="tt-ppli-col tt-ppli-col-info tt-justify-content-md-end"
+                    >
+                      <div class="tt-ppli-info">
+                        Content management system with media handling
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </a>
+
+              <!-- SkoolBridge App -->
+              <a href="/project-details/skoolbridge" class="tt-ppl-item">
+                <div class="tt-ppli-preview">
+                  <div class="tt-ppli-preview-image">
+                    <img
+                      src="assets/img/portfolio/800/skoolbridge-app.png"
+                      alt="SkoolBridge Educational App"
+                    />
+                  </div>
+                </div>
+                <div class="tt-ppl-item-inner">
+                  <div class="tt-ppl-item-holder">
+                    <div class="tt-ppli-col tt-ppli-col-count">
+                      <div class="tt-ppli-count">10</div>
+                    </div>
+                    <div class="tt-ppli-col tt-ppli-col-caption">
+                      <div class="tt-ppli-caption">
+                        <h2 class="tt-ppli-title">SkoolBridge App</h2>
+                        <div class="tt-ppli-categories">
+                          <div class="tt-ppli-category">React Native</div>
+                          <div class="tt-ppli-category">Education</div>
+                          <div class="tt-ppli-category">Mobile</div>
+                        </div>
+                      </div>
+                    </div>
+                    <div
+                      class="tt-ppli-col tt-ppli-col-info tt-justify-content-md-end"
+                    >
+                      <div class="tt-ppli-info">
+                        Educational platform connecting students and tutors
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Projects Summary -->
+      <div class="tt-section no-padding padding-top-xlg-40 padding-bottom-xlg-40">
+        <div class="tt-section-inner">
+          <div class="tt-scrolling-text-crossed">
+            <div class="tt-scrolling-text-crossed-inner">
+              <div
+                class="tt-scrolling-text scrt-dyn-separator scrt-color-reverse"
+                data-scroll-speed="7"
+                data-change-direction="true"
+                data-opposite-direction="true"
+              >
+                <div class="tt-scrt-inner">
+                  <div class="tt-scrt-content">
+                    Technologies: React • Angular • React Native • Node.js • Express • Laravel • Astro • Tailwind CSS
+                    <span class="tt-scrt-separator">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          d="M13.025 1l-2.847 2.828 6.176 6.176h-16.354v3.992h16.354l-6.176 6.176 2.847 2.828 10.975-11z"
+                        ></path>
+                      </svg>
+                    </span>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="tt-scrolling-text scrt-dyn-separator"
+                data-scroll-speed="7"
+                data-change-direction="true"
+              >
+                <div class="tt-scrt-inner">
+                  <div class="tt-scrt-content">
+                    Project Types: ERP Systems • Mobile Apps • E-commerce • SEO Websites • Admin Dashboards • CMS • Booking Systems
+                    <span class="tt-scrt-separator">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          d="M13.025 1l-2.847 2.828 6.176 6.176h-16.354v3.992h16.354l-6.176 6.176 2.847 2.828 10.975-11z"
+                        ></path>
+                      </svg>
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA Section -->
+      <div
+        class="tt-section padding-top-xlg-120 padding-bottom-xlg-120 border-top"
+        id="contact"
+      >
+        <div class="tt-section-inner tt-wrap">
+          <div class="tt-row margin-bottom-40">
+            <div class="tt-col-xl-8">
+              <div class="tt-heading tt-heading-xxxlg no-margin">
+                <h3 class="tt-heading-subtitle tt-text-reveal">Next Project?</h3>
                 <h2 class="tt-heading-title tt-text-reveal">
-                  About the<br /> Project
+                  Let's Build<br /> Something
                 </h2>
               </div>
             </div>
 
-            <div class="tt-col-lg-8">
-              <div class="tt-anim-fadeinup">
-                <p>
-                  Luxe Jewels is a premium jewellery brand based in Jaipur,
-                  specializing in traditional and contemporary designs. The
-                  client approached me to create a complete brand identity that
-                  would reflect their heritage while appealing to modern,
-                  sophisticated customers.
-                </p>
-
-                <p>
-                  The challenge was to balance traditional craftsmanship with
-                  modern aesthetics. The brand needed to communicate luxury,
-                  authenticity, and timeless elegance while remaining accessible
-                  to a younger audience interested in heritage jewellery.
-                </p>
-
-                <p>
-                  Every design element was carefully crafted to tell the brand's
-                  story - from the logo inspired by traditional jewellery motifs
-                  to the color palette reflecting precious stones and metals.
-                </p>
+            <div
+              class="tt-col-xl-4 tt-align-self-end tt-xl-column-reverse margin-top-40"
+            >
+              <div
+                class="max-width-600 margin-bottom-10 tt-text-uppercase text-pretty tt-text-reveal"
+              >
+                Ready to start your next web or mobile application project?
+                Let's discuss how we can bring your ideas to life.
               </div>
 
               <div
-                class="tt-project-info-list tt-pil-inline tt-anim-fadeinup margin-top-40"
+                class="tt-big-round-ptn margin-top-30 margin-bottom-xlg-80 tt-anim-fadeinup"
               >
-                <ul>
-                  <li>
-                    <div class="pi-list-heading">Client</div>
-                    <div class="pi-list-cont">Luxe Jewels</div>
-                  </li>
-                  <li>
-                    <div class="pi-list-heading">Year</div>
-                    <div class="pi-list-cont">2023</div>
-                  </li>
-                  <li>
-                    <div class="pi-list-heading">Services</div>
-                    <div class="pi-list-cont">
-                      Brand Identity, Packaging, Social Media
-                    </div>
-                  </li>
-                  <li>
-                    <div class="pi-list-heading">Location</div>
-                    <div class="pi-list-cont">Jaipur, India</div>
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- <div class="tt-section no-padding-top">
-        <div class="tt-section-inner">
-          <div class="tt-image tti-full-height">
-            <figure>
-              <img
-                src="assets/img/portfolio/single-project/project-1/1920/project-1-1.jpg"
-                class="tt-image-parallax tt-anim-zoomin"
-                loading="lazy"
-                alt="Luxe Jewels Brand Identity"
-              />
-              <figcaption>
-                Complete brand identity showcasing logo, color palette, and
-                typography
-              </figcaption>
-            </figure>
-          </div>
-        </div>
-      </div> -->
-
-      <!-- <div class="tt-section">
-        <div class="tt-section-inner tt-wrap">
-          <div class="tt-row">
-            <div class="tt-col-lg-9">
-              <div class="text-xxlg tt-text-reveal">
-                "The new brand identity helped us increase our premium
-                perception by 40% and social media engagement by 65% within the
-                first quarter."
-              </div>
-            </div>
-
-            <div class="tt-col-lg-3"></div>
-          </div>
-        </div>
-      </div> -->
-
-      <div class="tt-section">
-        <div class="tt-section-inner tt-wrap">
-          <div class="tt-gallery ttga-hover">
-            <div class="tt-grid ttgr-layout-3 ttgr-gap-2 ttgr-not-cropped
-">
-              <div class="tt-grid-items-wrap isotope-items-wrap">
-                <div class="tt-grid-item isotope-item">
-                  <div class="ttgr-item-inner">
-                    <a
-                      href="assets/img/portfolio/single-project/project-1/1920/project-1-2.png"
-                      class="tt-gallery-item"
-                      data-cursor="View"
-                      data-fancybox="gallery-459719"
-                    >
-                      <div class="tt-gallery-item-inner">
-                        <div class="tt-gallery-image-wrap tt-anim-zoomin">
-                          <figure class="tt-gallery-image ttgr-height">
-                            <img
-                              src="assets/img/portfolio/single-project/project-1/1200/project-1-2.png"
-                              loading="lazy"
-                              alt="Packaging Design"
-                            />
-                          </figure>
-                        </div>
-                      </div>
-                    </a>
+                <a
+                  href="/contact"
+                  class="tt-big-round-ptn-holder tt-magnetic-item"
+                >
+                  <div class="tt-big-round-ptn-inner">
+                    Contact<br /> Me
                   </div>
-                </div>
-
-                <div class="tt-grid-item isotope-item">
-                  <div class="ttgr-item-inner">
-                    <a
-                      href="assets/img/portfolio/single-project/project-1/1920/project-1-3.png"
-                      class="tt-gallery-item"
-                      data-cursor="View"
-                      data-fancybox="gallery-459719"
-                      data-caption="Jewellery collection catalog design"
-                    >
-                      <div class="tt-gallery-item-inner">
-                        <div class="tt-gallery-image-wrap tt-anim-zoomin">
-                          <figure class="tt-gallery-image ttgr-height">
-                            <img
-                              src="assets/img/portfolio/single-project/project-1/1200/project-1-3.png"
-                              loading="lazy"
-                              alt="Catalog Design"
-                            />
-                          </figure>
-                        </div>
-                      </div>
-                    </a>
-                  </div>
-                </div>
-
-                <div class="tt-grid-item isotope-item">
-                  <div class="ttgr-item-inner">
-                    <a
-                      href="assets/img/portfolio/single-project/project-1/1920/project-1-4.png"
-                      class="tt-gallery-item"
-                      data-cursor="View"
-                      data-fancybox="gallery-459719"
-                    >
-                      <div class="tt-gallery-item-inner">
-                        <div class="tt-gallery-image-wrap tt-anim-zoomin">
-                          <figure class="tt-gallery-image ttgr-height">
-                            <img
-                              src="assets/img/portfolio/single-project/project-1/1200/project-1-4.png"
-                              loading="lazy"
-                              alt="Business Stationery"
-                            />
-                          </figure>
-                        </div>
-                      </div>
-                    </a>
-                  </div>
-                </div>
-
-                <div class="tt-grid-item isotope-item">
-                  <div class="ttgr-item-inner">
-                    <a
-                      href="assets/img/portfolio/single-project/project-1/1920/project-1-5.png"
-                      class="tt-gallery-item"
-                      data-cursor="View"
-                      data-fancybox="gallery-459719"
-                    >
-                      <div class="tt-gallery-item-inner">
-                        <div class="tt-gallery-image-wrap tt-anim-zoomin">
-                          <figure class="tt-gallery-image ttgr-height">
-                            <img
-                              src="assets/img/portfolio/single-project/project-1/1200/project-1-5.png"
-                              loading="lazy"
-                              alt="Social Media Creatives"
-                            />
-                          </figure>
-                        </div>
-                      </div>
-                    </a>
-                  </div>
-                </div>
-
-                <div class="tt-grid-item isotope-item">
-                  <div class="ttgr-item-inner">
-                    <a
-                      href="assets/img/portfolio/single-project/project-1/1920/project-1-6.png"
-                      class="tt-gallery-item"
-                      data-cursor="View"
-                      data-fancybox="gallery-459719"
-                    >
-                      <div class="tt-gallery-item-inner">
-                        <div class="tt-gallery-image-wrap tt-anim-zoomin">
-                          <figure class="tt-gallery-image ttgr-height">
-                            <img
-                              src="assets/img/portfolio/single-project/project-1/1200/project-1-6.png"
-                              loading="lazy"
-                              alt="Website Design Mockup"
-                            />
-                          </figure>
-                        </div>
-                      </div>
-                    </a>
-                  </div>
-                </div>
-
-                <div class="tt-grid-item isotope-item">
-                  <div class="ttgr-item-inner">
-                    <a
-                      href="assets/img/portfolio/single-project/project-1/1920/project-1-7.png"
-                      class="tt-gallery-item"
-                      data-cursor="View"
-                      data-fancybox="gallery-459719"
-                    >
-                      <div class="tt-gallery-item-inner">
-                        <div class="tt-gallery-image-wrap tt-anim-zoomin">
-                          <figure class="tt-gallery-image ttgr-height">
-                            <img
-                              src="assets/img/portfolio/single-project/project-1/1200/project-1-7.png"
-                              loading="lazy"
-                              alt="Marketing Collaterals"
-                            />
-                          </figure>
-                        </div>
-                      </div>
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- <div
-        class="tt-section padding-top-xlg-120 padding-bottom-xlg-140 border-top"
-      >
-        <div class="tt-section-inner tt-wrap">
-          <div class="tt-next-project">
-            <div class="tt-row">
-              <div class="tt-col-md-7">
-                <div class="tt-next-project-caption">
-                  <div class="tt-np-top tt-anim-fadeinup">
-                    <a href="/project" class="tt-btn tt-btn-link">
-                      <span data-hover="All Works">All Works</span>
-                      <span class="tt-btn-icon"
-                        ><i class="fas fa-arrow-right"></i></span
-                      >
-                    </a>
-                  </div>
-                  <h3 class="tt-np-title tt-text-reveal">Next<br /> Project</h3>
-                </div>
+                </a>
               </div>
 
-              <div class="tt-col-md-5 tt-align-self-center">
-                <div class="tt-next-project-item">
-                  <a
-                    href="/project"
-                    class="tt-npi-image"
-                    data-cursor="View<br>Project"
+              <div class="contact-info">
+                <p>
+                  <strong>Email:</strong>
+                  <a href="mailto:Mayank07feb@gmail.com"
+                    >Mayank07feb@gmail.com</a
                   >
-                    <figure class="tt-npi-image-inner">
-                      <img
-                        src="assets/img/portfolio/800/healthcare.png"
-                        class="tt-anim-zoomin"
-                        loading="lazy"
-                        alt="Healthcare Clinic Project"
-                      />
-                    </figure>
-                  </a>
-                  <div class="tt-npi-caption">
-                    <div class="tt-npi-title">
-                      <a href="/project">Healthcare Clinic</a>
-                    </div>
-                    <div class="tt-npi-categories-wrap">
-                      <div class="tt-npi-category">Healthcare</div>
-                      <div class="tt-npi-category">Professional</div>
-                    </div>
-                  </div>
-                </div>
+                </p>
+                <p>
+                  <strong>Phone / WhatsApp:</strong>
+                  <a href="tel:+917905111789">+91 7905111789</a>
+                </p>
+                <p><strong>Location:</strong> Kanpur, UP, India</p>
               </div>
             </div>
           </div>
         </div>
-      </div> -->
+      </div>
     </div>
   </div>
 </Layout>
